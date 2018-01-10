@@ -94,5 +94,5 @@ Languages -> Node.js -> (Select module that you want)
 
 8. Start the compilation process:
 ```
-make V=99
+make V=s
 ```
