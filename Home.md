@@ -79,7 +79,9 @@ make menuconfig
 > Select the following options:
 > 
 >  Target System: Ralink RT288x/RT3xxx
+> 
 >  Subtarget: MT7688 based boards
+> 
 >  Target Profile: LinkIt7688
 > 
 
