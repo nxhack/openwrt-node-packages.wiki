@@ -19,7 +19,8 @@ git clone https://github.com/openwrt/chaos_calmer.git
 ```
 3. Prepare the default configuration file for feeds: 
 ```
-cd openwrt
+# cd openwrt
+cd chaos_calmer
 cp feeds.conf.default feeds.conf
 ```
 4. Add the LinkIt Smart 7688 development board's feed: 
