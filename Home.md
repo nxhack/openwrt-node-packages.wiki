@@ -14,7 +14,8 @@ cd Build_Path_Some_Where
 ```
 2. Download the OpenWrt CC source codes: 
 ```
-git clone git://git.openwrt.org/15.05/openwrt.git
+// git clone git://git.openwrt.org/15.05/openwrt.git
+git clone https://github.com/openwrt/chaos_calmer.git
 ```
 3. Prepare the default configuration file for feeds: 
 ```
