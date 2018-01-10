@@ -40,12 +40,15 @@ echo 'src-git node https://github.com/nxhack/openwrt-node-packages.git;for-15.05
 wget https://gist.githubusercontent.com/nxhack/7ced4d866a59ebc72737589b49a220f8/raw/1bebfe9f6091f55a5856bc4af00da456a4995b09/mtk-linkit.patch
 patch -p1 < mtk-linkit.patch
 ```
-5-2. Copy kernel objects for support kernel 3.18.45: 
+5-2. Copy kernel objects for support kernel 3.18.45: (latest: 3.18.91)
 
 see : https://github.com/MediaTek-Labs/linkit-smart-7688-feed/issues/37
 ```
 cp ./feeds/linkit/mtk-sdk-wifi/wifi_binary/mt_wifi.ko_3.18.44 ./feeds/linkit/mtk-sdk-wifi/wifi_binary/mt_wifi.ko_3.18.45
 cp ./feeds/linkit/mtk-sdk-wifi/wifi_binary/mt_wifi.ko_3.18.44_all ./feeds/linkit/mtk-sdk-wifi/wifi_binary/mt_wifi.ko_3.18.45_all
+cp ./feeds/linkit/mtk-sdk-wifi/wifi_binary/mt_wifi.ko_3.18.44 ./feeds/linkit/mtk-sdk-wifi/wifi_binary/mt_wifi.ko_3.18.91
+cp ./feeds/linkit/mtk-sdk-wifi/wifi_binary/mt_wifi.ko_3.18.44_all ./feeds/linkit/mtk-sdk-wifi/wifi_binary/mt_wifi.ko_3.18.91_all
+
 ```
 5-3. Fix build error of depend on node.js version: 
 ```
