@@ -68,10 +68,7 @@ patch -p1 < fix-git-submodule.patch
 6-1. Use node.js custom packages: 
 ```
 rm ./package/feeds/packages/node
-rm ./package/feeds/packages/node-arduino-firmata
-rm ./package/feeds/packages/node-cylon
-rm ./package/feeds/packages/node-hid
-rm ./package/feeds/packages/node-serialport
+rm ./package/feeds/packages/node-*
 ./scripts/feeds install -a -p node
 ```
 7. Prepare the kernel configuration:
