@@ -78,6 +78,14 @@ rm ./package/feeds/packages/node
 rm ./package/feeds/packages/node-*
 ./scripts/feeds install -a -p node
 ```
+6-2. Use Intel® IoT Developer Kit custom packages: 
+```
+rm ./package/feeds/packages/swig
+rm ./package/feeds/packages/libmraa
+rm ./package/feeds/packages/libupm
+./scripts/feeds install -a -p inteliot
+```
+
 7. Prepare the kernel configuration:
 ```
 make menuconfig
