@@ -38,7 +38,7 @@ echo 'src-git inteliot https://github.com/nxhack/openwrt-intel-iot-devkit.git' >
 
 5. Update the feed information for all available packages to build the firmware: 
 ```
-./scripts/feeds update
+./scripts/feeds update -a
 ```
 5-1. Change the packages installed as default: 
 ```
