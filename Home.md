@@ -1,6 +1,6 @@
 Welcome to the openwrt-node-packages wiki!
 
-## Linkit Smart 7688 + node.js v6.x + HomeKit HomeBrdige
+## Linkit Smart 7688 + node.js v6.x,v8.x + HomeKit HomeBrdige
 MediaTek [Build the firmware from source codes](https://docs.labs.mediatek.com/resource/linkit-smart-7688/en/tutorials/firmware-and-bootloader/build-the-firmware-from-source-codes)  + add some modifications.
  
 1. Install prerequisite packages to build the firmware: 
@@ -52,16 +52,11 @@ see : https://github.com/MediaTek-Labs/linkit-smart-7688-feed/issues/37
 cp ./feeds/linkit/mtk-sdk-wifi/wifi_binary/mt_wifi.ko_3.18.44 ./feeds/linkit/mtk-sdk-wifi/wifi_binary/mt_wifi.ko_3.18.109
 cp ./feeds/linkit/mtk-sdk-wifi/wifi_binary/mt_wifi.ko_3.18.44_all ./feeds/linkit/mtk-sdk-wifi/wifi_binary/mt_wifi.ko_3.18.109_all
 ```
-5-3. Fix build error of depend on node.js version: 
-```
-wget https://gist.githubusercontent.com/nxhack/4357d51918ba8f3cb5cc00080ad0815c/raw/e96758224ade8cb224523aedf5ea3249a6a59425/MRAA.patch
-patch -p1 < MRAA.patch
-```
-5-4. Prepare for building node.js(patch to toolchain)
+5-3. Prepare for building node.js(patch to toolchain)
 ```
 patch -p1 < ./feeds/node/for_building_latest_node.patch
 ```
-5-5. FIX: git submodule command not work properly. 
+5-4. FIX: git submodule command not work properly. 
 ```
 wget https://gist.githubusercontent.com/nxhack/78fa1df0a1224a168191dd1ab5b3336e/raw/94b6ded945c61809103e529ddbc41cb4cb757792/fix-git-submodule.patch
 patch -p1 < fix-git-submodule.patch
