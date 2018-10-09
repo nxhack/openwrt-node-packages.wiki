@@ -31,7 +31,7 @@ echo 'src-git node https://github.com/nxhack/openwrt-node-packages.git;for-15.05
 ```
 4-2. Add Intel® IoT Developer Kit packages feed:
 ```
-echo 'src-git inteliot https://github.com/nxhack/openwrt-intel-iot-devkit.git' >> feeds.conf
+echo 'src-git inteliot https://github.com/nxhack/openwrt-intel-iot-devkit.git;for-15.05' >> feeds.conf
 ```
 
 5. Update the feed information for all available packages to build the firmware: 
